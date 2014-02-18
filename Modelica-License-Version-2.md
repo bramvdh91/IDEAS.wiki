@@ -1,5 +1,3 @@
-**Preamble**. The goal of this license is that Modelica related model libraries, software, images, documents, data files etc. can be used freely in the original or a modified form, in open source and in commercial environments (as long as the license conditions below are fulfilled, in particular sections 2c) and 2d). The Original Work is provided free of charge and the use is completely at your own risk. Developers of free Modelica packages are encouraged to utilize this license for their work.
-
 The [Modelica License](https://www.modelica.org/licenses/ModelicaLicense2) applies to any Original Work that contains the following licensing notice adjacent to the copyright notice(s) for this Original Work:
 
 **Licensed by [KU Leuven](http://www.kuleuven.be/kuleuven/) and [3E](http://www.3e.eu/) under the Modelica License 2**
