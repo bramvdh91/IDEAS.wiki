@@ -56,6 +56,6 @@ Documentation
 4.  Add model documentation to the ``info`` section. 
 5.  Add author information to the ``revision`` section.
 6.  Run a spell check.
-7. For complex packages, provide a User's Guide, and reference the
+7.  For complex packages, provide a User's Guide, and reference the
     User's Guide in ``Buildings.UsersGuide``.
 
