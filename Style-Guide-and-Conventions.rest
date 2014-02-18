@@ -1,0 +1,61 @@
+This page provides a check list that should be used when contributing a
+new class (model, block, function etc.) to the library.
+
+General
+-------
+
+1. Partial classes and base classes that are not of interest to the user should be stored in a subdirectory called ``BaseClasses``.
+2. Do not copy sections of code. Use object inheritance.
+3. Implement new components of building component, fluid flow and electric systems by extending from the partial classes in the respective ``Interfaces`` directories.
+4. Use the full package names when instantiating a class.
+
+Type Declarations
+-----------------
+
+1. Declare variables and final parameters that are not of interest to users as protected.
+2. Set default parameter values as follows:
+   
+   a. If a parameter value can range over a large region, do not provide a default value. 
+   b. If a parameter value does not vary significantly, provide a default
+      by using its start attribute, e.g. use
+      
+      .. code-block:: modelica
+
+         parameter Real eps(start=0.8, min=0, max=1, unit="1") "Heat exchanger effectiveness";
+
+   c. If a parameter value can be precomputed based on other parameters, set its default value to this equation, e.g.
+
+      .. code-block:: modelica
+
+         parameter Medium.MassFlowRate mFloSmall(min=0) = 1E-4*mFloNom;
+
+   d. If a parameter value should not be changed by a user, use the ``final`` keyword.
+
+3. For any variable or parameter that may need to be solved numerically, provide a value for the ``start`` and ``nominal`` attribute.
+4. Use types from ``Modelica.SIunits`` where possible.
+
+Equations and Algorithms
+------------------------
+
+1.  Avoid events where possible.
+2.  Only divide by quantities that cannot take on zero. 
+3.  Use SI units in all equations.
+4.  Use the ``assert`` function to check for invalid values of parameters or variables.
+5.  Use either graphical modeling or textual code. Avoid using both within one class.
+6.  For computational efficiency, equations shall were possible be differentiable and have a continuous first derivative.
+7.  Avoid equations where the first derivative with respect to another variable is zero, except at a single point. 
+8.  Do not replace an equation by a constant for a single value, unless the derivative of the original equation is zero for this value.
+9. Whenever possible, a Modelica tool should not have to do numerical differentiation. For example, in Dymola, if your model translation log shows ``Number of numerical Jacobians: 1`` (or any number other than zero), then enter on the command line ``Hidden.PrintFailureToDifferentiate = true;`` Next, translate the model again to see what functions cannot be differentiated symbolically. Then, implement symbolic derivatives for this function. See `implementation of function derivatives <Function-Derivatives>`__.
+
+Documentation
+-------------
+
+1.  Add a one-line comment to all parameters and variables, including protected ones.
+2.  Provided a detaield explanation of the implemented physics in the ``Specifications`` section in LaTeX.
+3.  Group similar variables using the ``group`` and ``tab`` annotation.
+4.  Add model documentation to the ``info`` section. 
+5.  Add author information to the ``revision`` section.
+6.  Run a spell check.
+7. For complex packages, provide a User's Guide, and reference the
+    User's Guide in ``Buildings.UsersGuide``.
+
