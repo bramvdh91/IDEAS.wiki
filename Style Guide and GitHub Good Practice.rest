@@ -4,10 +4,13 @@ new class (model, block, function etc.) to the library.
 General
 -------
 
-1. Partial classes and base classes that are not of interest to the user should be stored in a subdirectory called ``BaseClasses``.
-2. Do not copy sections of code. Use object inheritance.
-3. Implement new components of building component, fluid flow and electric systems by extending from the partial classes in the respective ``Interfaces`` directories.
-4. Use the full package names when instantiating a class.
+1. Follow the conventions in
+   `Annex60.UsersGuide.Conventions <http://simulationresearch.lbl.gov/modelica/releases/latest/help/Buildings_UsersGuide.html#Buildings.UsersGuide.Conventions>`__. (This link
+   will be replaced with a link to the Annex library when the first html version is posted.)
+2. Partial classes and base classes that are not of interest to the user should be stored in a subdirectory called ``BaseClasses``.
+3. Do not copy sections of code. Use object inheritance.
+4. Implement new components of building component, fluid flow and electric systems by extending from the partial classes in the respective ``Interfaces`` directories.
+5. Use the full package names when instantiating a class.
 
 Use of this GitHub repository
 -----------------------------
