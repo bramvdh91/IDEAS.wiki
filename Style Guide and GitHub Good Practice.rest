@@ -23,7 +23,7 @@ Use of this GitHub repository
 
 4.  Before making a github pull-request of the ```compare```-branch to the ```base```-branch, always first do an opposite pull-and-merge of the desired ```base```-branch to the ```compare```-branch to have a conflict-free pull request to be reviewed by a third person.
 
-5.  Use GitHub Flavored Markdown (e.g. https://help.github.com/articles/github-flavored-markdown/) in all issue discussion or in the wiki.
+5.  Use `GitHub Flavored Markdown <https://help.github.com/articles/github-flavored-markdown/>`__ in all issue discussion or in the wiki.
 
 
 Type Declarations
