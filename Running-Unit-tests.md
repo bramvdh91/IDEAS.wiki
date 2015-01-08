@@ -7,11 +7,12 @@ First you need to download BuildingsPy from [https://github.com/lbl-srg/Building
     git clone git@github.com:lbl-srg/BuildingsPy.git
 
 ## Install BuildingsPy:
-This package needs to be built and installed. Open terminal in the BuildingsPy directory and execute:
+This package needs to be built and installed. Open terminal in the just downloaded BuildingsPy directory and execute:
 
     python setup.py build
     sudo python setup.py install
-this will install BuildingsPy.
+
+BuildingsPy is now installed.
 
 ## Run Unit test:
 The unit tests can be run by opening terminal in the IDEAS root directory and executing the following commands:
