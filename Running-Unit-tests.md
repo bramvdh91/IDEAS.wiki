@@ -1,5 +1,5 @@
 # IDEAS Unit tests
-This topic explains how to run the IDEAS unit tests. The instructions work on Linux but should work on Windows too (FIXME: a pull request is pending with some required changes for Windows. The current version might not work for Windows).
+This topic explains how to run the IDEAS unit tests. The instructions work on Linux and on Windows.
 
 ## Download BuildingsPy:
 First you need to download BuildingsPy from [https://github.com/lbl-srg/BuildingsPy](https://github.com/lbl-srg/BuildingsPy): 
