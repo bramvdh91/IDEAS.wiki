@@ -24,3 +24,5 @@ Open the file `IDEAS/IDEAS/RunUnitTests.py` and make sure you use the desired nu
     
     cd IDEAS/IDEAS
     python RunUnitTests.py
+
+The unit tests may not run if you do not have TidyLib installed. Since installing this can be quite cumbersome it is easier to disable the HTML checking functionality. This has been done by default in the script included in the library.
