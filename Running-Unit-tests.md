@@ -26,3 +26,17 @@ Open the file `IDEAS/IDEAS/RunUnitTests.py` and make sure you use the desired nu
     python RunUnitTests.py
 
 The unit tests may not run if you do not have TidyLib installed. Since installing this can be quite cumbersome it is easier to disable the HTML checking functionality. This has been done by default in the script included in the library.
+
+On windows, it also seems that using parallel processes does not work. Make sure that the code in `RunUnitTests.py` looks then like:
+```
+# Cancel the html check, as the tidy lib is not properly installed
+rt=r.Tester(check_html=False, executable='dymola')
+
+""" number of parallel processes started."""
+# Bug for more than 1 thread.
+rt.setNumberOfThreads(1)
+rt.run()
+```
+
+Notice that you can also run only the unittests contained in one package using the function `rt.setSinglePackage('MyLibrary.MyModel')`.
+
