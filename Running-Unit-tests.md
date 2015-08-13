@@ -25,6 +25,6 @@ Open the file `IDEAS/IDEAS/RunUnitTests.py` and make sure you use the desired nu
     cd IDEAS/IDEAS
     python RunUnitTests.py
 
-The unit tests may not run if you do not have TidyLib installed. Since installing this can be quite cumbersome it is easier to disable the HTML checking functionality by replacing `ut = u.Tester(check_html=True)' by `ut = u.Tester(check_html=False)` in `runUnitTest.py`.
+The unit tests may not run if you do not have TidyLib installed. Since installing this can be quite cumbersome it is easier to disable the HTML checking functionality by replacing `ut = u.Tester(check_html=True)` by `ut = u.Tester(check_html=False)` in `runUnitTest.py`.
 
 Notice that you can also run only the unittests contained in one package using the function `ut.setSinglePackage('MyLibrary.MyModel')`.
